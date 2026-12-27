@@ -1,0 +1,21 @@
+# Черновик зависимостей.
+# Точные версии зафиксировать после первого успешного запуска в Colab T4.
+pandas
+numpy
+matplotlib
+torch
+transformers
+accelerate
+sentence-transformers
+pydantic
+gradio
+pillow
+requests
+
+# Разработка и проверка
+pytest
+flake8
+jupyter
+ipykernel
+papermill
+nbclient
